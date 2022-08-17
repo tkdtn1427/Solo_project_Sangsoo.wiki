@@ -1,1 +1,1 @@
-[file:///C:/Users/Sangsoo/SPring_homeWork/Section4/solo_project/src/main/resources/static/docs/index.html]dasd
+[file:///C:/Users/Sangsoo/SPring_homeWork/Section4/solo_project/src/main/resources/static/docs/index.html]
